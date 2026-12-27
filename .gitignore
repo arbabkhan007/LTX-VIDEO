@@ -166,3 +166,9 @@ outputs/
 *.mp4
 *.png
 !tests/utils/car.png
+
+# Generated media for the school tournament trailer. The 4K master stays in
+# the workspace as a deliverable; only its small render guide is versioned.
+assets/
+deliverables/*
+!deliverables/README.md
